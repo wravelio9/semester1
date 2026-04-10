@@ -1,0 +1,107 @@
+
+
+content = """
+RINGKASAN KISI-KISI UAS
+Mata Kuliah: BASIC STATISTICS
+==================================================
+
+1. ESTIMASI INTERVAL RATA-RATA DUA ARAH (UJI T)
+--------------------------------------------------
+Tujuan:
+Mengestimasi interval rata-rata populasi dari sampel kecil (n = 8)
+dengan simpangan baku populasi tidak diketahui.
+
+Digunakan:
+- Distribusi T (T-Student)
+- Derajat kebebasan (df) = n - 1
+
+Langkah:
+1. Hitung rata-rata sampel: xbar
+2. Hitung simpangan baku sampel: s
+3. Tentukan tingkat kepercayaan (biasanya 95%)
+4. Cari nilai t dari tabel T
+5. Interval kepercayaan:
+   xbar ± t * (s / sqrt(n))
+
+==================================================
+
+2. HIPOTESIS TESTING 1 SAMPEL (UJI Z)
+--------------------------------------------------
+Tujuan:
+Menguji apakah rata-rata sampel sama dengan rata-rata populasi tertentu.
+
+Hipotesis:
+H0: mu = mu0
+H1: mu ≠ mu0 (atau > / <)
+
+Statistik uji:
+Z = (xbar - mu0) / (sigma / sqrt(n))
+
+Keputusan:
+- Tolak H0 jika |Z hitung| > Z tabel
+- Atau jika p-value < alpha (0.05)
+
+==================================================
+
+3. HIPOTESIS TESTING 2 SAMPEL BERPASANGAN (PAIRED T-TEST)
+--------------------------------------------------
+Tujuan:
+Menguji perbedaan dua kondisi yang berpasangan (n = 12).
+
+Langkah:
+1. Hitung selisih tiap pasangan:
+   di = x1i - x2i
+2. Hitung rata-rata selisih:
+   dbar
+3. Hitung simpangan baku selisih:
+   sd
+4. Statistik uji:
+   t = dbar / (sd / sqrt(n))
+5. df = n - 1
+
+==================================================
+
+4. REGRESI LINEAR SEDERHANA (PERHITUNGAN MANUAL)
+--------------------------------------------------
+Jumlah data: n = 10
+
+Model regresi:
+yhat = b0 + b1*x
+
+Langkah:
+1. Hitung:
+   sum x, sum y, sum x^2, sum xy
+2. Hitung slope:
+   b1 = (n*sum(xy) - sum(x)*sum(y)) / (n*sum(x^2) - (sum(x))^2)
+3. Hitung intercept:
+   b0 = ybar - b1*xbar
+4. Koefisien determinasi:
+   R^2 = proporsi variasi Y yang dijelaskan oleh X
+
+==================================================
+
+5. ANALISIS REGRESI MENGGUNAKAN EXCEL (INTERPRETASI)
+--------------------------------------------------
+Fokus:
+Interpretasi output Excel, bukan perhitungan.
+
+Yang diperhatikan:
+1. Persamaan regresi (b0 dan b1)
+2. p-value
+3. Tingkat signifikansi alpha = 0.05
+
+Keputusan:
+- p-value < 0.05  -> signifikan
+- p-value >= 0.05 -> tidak signifikan
+
+Prediksi:
+yhat = b0 + b1*x
+
+==================================================
+"""
+
+file_path = "/mnt/data/Kisi-Kisi_UAS_Basic_Statistics.txt"
+with open(file_path, "w") as f:
+    f.write(content)
+
+file_path
